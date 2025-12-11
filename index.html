@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>萌宠泡泡浴 | 宠物洗浴中心</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-paw"></i> 萌宠泡泡浴
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">首页</a></li>
+            <li><a href="#services">服务项目</a></li>
+            <li><a href="#gallery">萌宠瞬间</a></li>
+            <li><a href="#booking" class="btn-nav">立即预约</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>给毛孩子最温柔的呵护</h1>
+            <p>专业的洗护，舒适的环境，让您的爱宠享受五星级SPA体验。</p>
+            <a href="#booking" class="btn-primary">预约体验 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+            <!-- 使用占位图，实际开发可替换 -->
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="快乐的狗狗">
+        </div>
+    </section>
+
+    <!-- 特色功能 -->
+    <section class="features">
+        <div class="feature-item">
+            <i class="fas fa-heart"></i>
+            <h3>爱心呵护</h3>
+            <p>我们将每只宠物视为家人，全程温柔对待。</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-pump-soap"></i>
+            <h3>天然洗护</h3>
+            <p>使用进口天然植物香波，温和不刺激。</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-home"></i>
+            <h3>舒适环境</h3>
+            <p>恒温恒湿，宽敞明亮，减少宠物应激。</p>
+        </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section id="services" class="services">
+        <h2 class="section-title">我们的服务</h2>
+        <div class="service-cards">
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1535096628362-93744900a3b7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="精细洗护">
+                </div>
+                <div class="card-content">
+                    <h3>精细洗护</h3>
+                    <p>包含洗澡、挤肛门腺、剪指甲、清理耳道等全套基础护理。</p>
+                    <span class="price">¥ 68 起</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1596272875729-ed2c21ebbbd0?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="美容造型">
+                </div>
+                <div class="card-content">
+                    <h3>美容造型</h3>
+                    <p>专业造型师量身定制，打造最可爱的萌宠形象。</p>
+                    <span class="price">¥ 128 起</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="特色SPA">
+                </div>
+                <div class="card-content">
+                    <h3>特色SPA</h3>
+                    <p>牛奶浴、碳酸泉，深层清洁毛囊，舒缓放松。</p>
+                    <span class="price">¥ 158 起</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="日托寄养">
+                </div>
+                <div class="card-content">
+                    <h3>日托寄养</h3>
+                    <p>短期看护，超大活动空间，专人陪玩。</p>
+                    <span class="price">¥ 50 / 天</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 萌宠瞬间 (图集) -->
+    <section id="gallery" class="gallery">
+        <h2 class="section-title">萌宠瞬间</h2>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=60" alt="Pet 1">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=60" alt="Pet 2">
+            <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=60" alt="Pet 3">
+            <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=60" alt="Pet 4">
+        </div>
+    </section>
+
+    <!-- 预约表单 -->
+    <section id="booking" class="booking">
+        <div class="booking-container">
+            <div class="booking-text">
+                <h2>预约服务</h2>
+                <p>为了给您提供更好的服务，请提前预约。收到信息后我们会尽快联系您确认。</p>
+                <ul class="contact-info">
+                    <li><i class="fas fa-phone-alt"></i> 123-4567-8900</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 快乐星球宠物大街88号</li>
+                    <li><i class="fas fa-clock"></i> 09:00 - 21:00 (周一至周日)</li>
+                </ul>
+            </div>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label for="name">您的称呼</label>
+                    <input type="text" id="name" placeholder="请输入您的姓名" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">联系电话</label>
+                    <input type="tel" id="phone" placeholder="请输入手机号码" required>
+                </div>
+                <div class="form-group">
+                    <label for="pet-type">宠物类型</label>
+                    <select id="pet-type">
+                        <option value="dog">狗狗</option>
+                        <option value="cat">猫咪</option>
+                        <option value="other">其他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="service">选择服务</label>
+                    <select id="service">
+                        <option value="wash">精细洗护</option>
+                        <option value="groom">美容造型</option>
+                        <option value="spa">特色SPA</option>
+                        <option value="care">日托寄养</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">预约日期</label>
+                    <input type="date" id="date" required>
+                </div>
+                <button type="submit" class="btn-submit">提交预约</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-paw"></i> 萌宠泡泡浴
+            </div>
+            <p>&copy; 2025 萌宠泡泡浴中心. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fab fa-weibo"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
